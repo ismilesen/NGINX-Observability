@@ -1,0 +1,7 @@
+prometheus:
+  prometheusSpec:
+    enableRemoteWriteReceiver: true
+
+grafana:
+  service:
+    type: ClusterIP
